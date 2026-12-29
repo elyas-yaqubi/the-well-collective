@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { radio, useRadio } from './radio'
-import './Radio.css'
+import { radio, useRadio } from './radioStore'
+import './radio.css'
 
 function formatTime(seconds: number) {
     const s = Math.floor(seconds)

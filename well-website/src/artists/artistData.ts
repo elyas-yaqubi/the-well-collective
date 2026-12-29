@@ -1,7 +1,7 @@
 import type { PortableTextBlock } from '@portabletext/react'
 import { createImageUrlBuilder, type SanityImageSource } from '@sanity/image-url'
 import { sanity } from '../lib/sanity'
-import type { Track } from '../radio/radio'
+import type { Track } from '../radio/radioStore'
 
 export type ArtistCard = {
     _id: string

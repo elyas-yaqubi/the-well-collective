@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react'
 import { PortableText } from '@portabletext/react'
 import { Link, useParams } from 'react-router'
 import { useSanityQuery } from '../lib/useSanityQuery'
-import { radio, useRadio, type Track } from '../radio/radio'
+import { radio, useRadio, type Track } from '../radio/radioStore'
 import { accent, ARTIST_QUERY, squareImage, toTracks, type Artist, type Release } from './artistData'
 import './artists.css'
 
